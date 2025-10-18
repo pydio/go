@@ -31,7 +31,6 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gosimple/slug"
 	"github.com/spf13/cobra"
 )
 
